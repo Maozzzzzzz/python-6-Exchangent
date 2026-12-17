@@ -108,3 +108,4 @@ npm run build
 - [系統設計文件](docs/superpowers/specs/2026-11-03-exchange-advisor-design.md)
 - [互動式系統架構圖](docs/diagrams/exangent-system-architecture.html)
 - [互動式使用者流程圖](docs/diagrams/exangent-user-flow.html)
+- [AI 協作紀錄](docs/ai-collaboration-log.md)
